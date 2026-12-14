@@ -22,13 +22,6 @@
                       "gpu":  "all"
                   },
                   {
-                      "name":  "crash_log.txt",
-                      "path":  "SAMP/crash_log.txt",
-                      "size":  3392,
-                      "url":  "https://archive.org/download/prestige-game-data/SAMP%2Fcrash_log.txt",
-                      "gpu":  "all"
-                  },
-                  {
                       "name":  "gta.dat",
                       "path":  "SAMP/gta.dat",
                       "size":  3789,
@@ -54,13 +47,6 @@
                       "path":  "SAMP/peds.ide",
                       "size":  36369,
                       "url":  "https://archive.org/download/prestige-game-data/SAMP%2Fpeds.ide",
-                      "gpu":  "all"
-                  },
-                  {
-                      "name":  "samplog.txt",
-                      "path":  "SAMP/samplog.txt",
-                      "size":  1562,
-                      "url":  "https://archive.org/download/prestige-game-data/SAMP%2Fsamplog.txt",
                       "gpu":  "all"
                   },
                   {
@@ -2582,12 +2568,48 @@
                       "size":  4253696,
                       "url":  "https://archive.org/download/prestige-game-data/texdb%2FSAMPCOL.img",
                       "gpu":  "all"
+                  },
+                  {
+                      "name":  "Adjustable.cfg",
+                      "path":  "Adjustable.cfg",
+                      "size":  1164,
+                      "url":  "https://archive.org/download/prestige-game-data/Adjustable.cfg",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "GTASAMP10.b",
+                      "path":  "GTASAMP10.b",
+                      "size":  195000,
+                      "url":  "https://archive.org/download/prestige-game-data/GTASAMP10.b",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "gta_sa.set",
+                      "path":  "gta_sa.set",
+                      "size":  159,
+                      "url":  "https://archive.org/download/prestige-game-data/gta_sa.set",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "gtasatelem.set",
+                      "path":  "gtasatelem.set",
+                      "size":  392,
+                      "url":  "https://archive.org/download/prestige-game-data/gtasatelem.set",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "stream.ini",
+                      "path":  "stream.ini",
+                      "size":  197,
+                      "url":  "https://archive.org/download/prestige-game-data/stream.ini",
+                      "gpu":  "all"
+                  },
+                  {
+                      "name":  "settings.json",
+                      "path":  "SAMP/settings.json",
+                      "size":  241,
+                      "url":  "https://archive.org/download/prestige-game-data/SAMP%2Fsettings.json",
+                      "gpu":  "all"
                   }
-            ,
-    {"name":"Adjustable.cfg","path":"Adjustable.cfg","size":1164,"url":"https://archive.org/download/prestige-game-data/Adjustable.cfg","gpu":"all"},
-    {"name":"GTASAMP10.b","path":"GTASAMP10.b","size":195000,"url":"https://archive.org/download/prestige-game-data/GTASAMP10.b","gpu":"all"},
-    {"name":"gta_sa.set","path":"gta_sa.set","size":159,"url":"https://archive.org/download/prestige-game-data/gta_sa.set","gpu":"all"},
-    {"name":"gtasatelem.set","path":"gtasatelem.set","size":392,"url":"https://archive.org/download/prestige-game-data/gtasatelem.set","gpu":"all"},
-    {"name":"stream.ini","path":"stream.ini","size":197,"url":"https://archive.org/download/prestige-game-data/stream.ini","gpu":"all"}
-  ]
+              ]
 }
